@@ -106,11 +106,11 @@ jing scripts/basisformat.rng data/*.xml
 
 ### GitHub
 
-Die für die Entstehung des Korpus verwendeten Dateien (Textdaten, Metadaten und Skripte) wurden als Repository in GitHub veröffentlicht.
+Die für die Entstehung des Korpus verwendeten Dateien (Textdaten, Metadaten und Skripte) wurden als [Repository in GitHub](https://github.com/deutschestextarchiv/soldatenbriefe) veröffentlicht.
 
 Die beim Daten-Ingest abgefragten Informationen dienen zur (auch maschinenlesbaren) Beschreibung des Textkorpus im Rahmen der `README`-Datei. Außerdem wird daraus die Landingpage (s. u.) gespeist. Die Dokumentation des Workflows erfolgt auf der GitHub-Wikiseite.
 
-### Landingpage
+### [Landingpage](https://www.dwds.de/d/korpora/soldatenbriefe)
 
 Das Textkorpus wird innerhalb der DWDS-Infrastruktur als Spezialkorpus „Historische Textsammlung“ veröffentlicht. Das DWDS bildet den „deutschen Wortschatz von 1600 bis heute“ ab und garantiert größtmögliche Sichtbarkeit für die im Text+\-Kontext bereitgestellten Sammlungen. Außerdem stehen dadurch verschiedene Entwicklungen zur Präsentation und Analyse der Textdaten zur Verfügung. Für alle Forschungsdaten wird als Voraussetzung für die anschließende Durchsuchbarkeit eine automatische Normalisierung vorgenommen. Die Dateien werden indiziert und ggfs. in das Metakorpus „Historische Korpora“ mit aufgenommen. Es werden verschiedene Derivate zur Verfügung gestellt: TCF, CMDI, Dublin Core. Und schließlich können die Texte mit DiaCollo, den Wortverlaufskurven sowie weiteren externen Tools analysiert werden.
 
