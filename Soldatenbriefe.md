@@ -1,4 +1,3 @@
-===
 
 - **Titel:** Soldatenbriefe des 18. und 19. Jahrhunderts
 - **Umfang:** 170 Briefe
