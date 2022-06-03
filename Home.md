@@ -1,9 +1,6 @@
 Soldatenbriefe
 ===
 
-
-
-:::info
 - **Titel:** Soldatenbriefe des 18. und 19. Jahrhunderts
 - **Umfang:** 170 Briefe
 - **Sprache:** (Früh-)Neuhochdeutsch
@@ -14,8 +11,6 @@ Soldatenbriefe
   * BBAW/Text+
   * Christian Thomas, Frank Wiegand, Marius Hug
 - **Lizenz:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
-
-:::
 
 
 ## Vorlage
